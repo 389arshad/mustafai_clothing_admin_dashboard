@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# npm cache
+.npm-cache-build/
+.npm/
+
+# Environment variables
+.env
+.env.*
+!.env.example

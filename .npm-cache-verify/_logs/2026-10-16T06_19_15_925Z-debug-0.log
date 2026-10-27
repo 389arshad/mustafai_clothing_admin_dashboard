@@ -1,0 +1,183 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Arshu\Documents\Codex\2026-10-16\i-want-you-to-create-a\outputs\clothing-admin-dashboard\.npmrc
+5 silly config load:file:C:\Users\Arshu\.npmrc
+6 silly config load:file:C:\Users\Arshu\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache-verify"
+9 verbose logfile logs-max:10 dir:C:\Users\Arshu\Documents\Codex\2026-10-16\i-want-you-to-create-a\outputs\clothing-admin-dashboard\.npm-cache-verify\_logs\2026-10-16T06_19_15_925Z-
+10 verbose logfile C:\Users\Arshu\Documents\Codex\2026-10-16\i-want-you-to-create-a\outputs\clothing-admin-dashboard\.npm-cache-verify\_logs\2026-10-16T06_19_15_925Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest @vitejs/plugin-react@latest
+15 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 514ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react set size:undefined disposed:false
+18 silly fetch manifest @rolldown/plugin-babel@^0.1.7 || ^0.2.0
+19 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fplugin-babel cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fplugin-babel 210ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fplugin-babel set size:undefined disposed:false
+22 silly fetch manifest @babel/core@^7.29.0 || ^8.0.0-rc.1
+23 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/npm 924ms
+25 http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 418ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore set size:undefined disposed:false
+27 silly fetch manifest @babel/preset-typescript@^8.0.0-0
+28 silly packumentCache full:https://registry.npmjs.org/@babel%2fpreset-typescript cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@babel%2fpreset-typescript 237ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/@babel%2fpreset-typescript set size:undefined disposed:false
+31 silly fetch manifest @babel/plugin-transform-runtime@^7.29.0 || ^8.0.0-rc.1
+32 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-runtime cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-transform-runtime 265ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-runtime set size:undefined disposed:false
+35 silly fetch manifest @babel/runtime@^7.27.0 || ^8.0.0-rc.1
+36 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@babel%2fruntime 425ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:undefined disposed:false
+39 silly fetch manifest rolldown@^1.0.0-rc.5
+40 silly packumentCache full:https://registry.npmjs.org/rolldown cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/rolldown 553ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/rolldown set size:undefined disposed:false
+43 silly fetch manifest vite@latest
+44 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/vite 2522ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/vite set size:undefined disposed:false
+47 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+48 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 981ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+51 silly fetch manifest @vitejs/devtools@^0.7.1
+52 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools 248ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools set size:undefined disposed:false
+55 silly fetch manifest @vitejs/devtools-oxc@^0.7.6
+56 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-oxc cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-oxc 175ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-oxc set size:undefined disposed:false
+59 silly fetch manifest @vitejs/devtools-rolldown@^0.7.6
+60 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-rolldown cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-rolldown 173ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-rolldown set size:undefined disposed:false
+63 silly fetch manifest @vitejs/devtools-vite@^0.7.6
+64 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vite cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-vite 140ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vite set size:undefined disposed:false
+67 silly fetch manifest @vitejs/devtools-vitest@^0.7.6
+68 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vitest cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-vitest 166ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vitest set size:undefined disposed:false
+71 silly fetch manifest vitest@*
+72 silly packumentCache full:https://registry.npmjs.org/vitest cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/vitest 283ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/vitest set size:undefined disposed:false
+75 silly fetch manifest @edge-runtime/vm@*
+76 silly packumentCache full:https://registry.npmjs.org/@edge-runtime%2fvm cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/@edge-runtime%2fvm 209ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/@edge-runtime%2fvm set size:undefined disposed:false
+79 silly fetch manifest @opentelemetry/api@^1.9.0
+80 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 1076ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+83 silly fetch manifest @vitest/browser-playwright@4.1.12
+84 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-playwright 138ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright set size:undefined disposed:false
+87 silly fetch manifest playwright@*
+88 silly packumentCache full:https://registry.npmjs.org/playwright cache-miss
+89 http fetch GET 200 https://registry.npmjs.org/playwright 1715ms (cache miss)
+90 silly packumentCache full:https://registry.npmjs.org/playwright set size:undefined disposed:false
+91 silly fetch manifest @vitest/browser-preview@4.1.12
+92 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview cache-miss
+93 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-preview 195ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview set size:undefined disposed:false
+95 silly fetch manifest @vitest/browser-webdriverio@^4.1.11
+96 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio cache-miss
+97 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-webdriverio 147ms (cache miss)
+98 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio set size:undefined disposed:false
+99 silly fetch manifest vitest@4.1.11
+100 silly packumentCache full:https://registry.npmjs.org/vitest cache-miss
+101 http fetch GET 200 https://registry.npmjs.org/vitest 28ms (cache hit)
+102 silly packumentCache full:https://registry.npmjs.org/vitest set size:2292063 disposed:false
+103 silly fetch manifest @types/node@^20.0.0 || ^22.0.0 || >=24.0.0
+104 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+105 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 60ms (cache hit)
+106 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11180437 disposed:false
+107 silly fetch manifest @vitest/browser-playwright@4.1.11
+108 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright cache-miss
+109 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-playwright 13ms (cache hit)
+110 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright set size:169352 disposed:false
+111 silly fetch manifest @vitest/browser-preview@4.1.11
+112 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview cache-miss
+113 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-preview 12ms (cache hit)
+114 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview set size:162239 disposed:false
+115 silly fetch manifest @vitest/browser-webdriverio@4.1.11
+116 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio cache-miss
+117 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-webdriverio 12ms (cache hit)
+118 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio set size:144024 disposed:false
+119 silly fetch manifest webdriverio@*
+120 silly packumentCache full:https://registry.npmjs.org/webdriverio cache-miss
+121 http fetch GET 200 https://registry.npmjs.org/webdriverio 396ms (cache miss)
+122 silly packumentCache full:https://registry.npmjs.org/webdriverio set size:undefined disposed:false
+123 silly fetch manifest puppeteer-core@>=22.x <=24.x
+124 silly packumentCache full:https://registry.npmjs.org/puppeteer-core cache-miss
+125 http fetch GET 200 https://registry.npmjs.org/puppeteer-core 237ms (cache miss)
+126 silly packumentCache full:https://registry.npmjs.org/puppeteer-core set size:undefined disposed:false
+127 silly fetch manifest @vitest/coverage-istanbul@4.1.11
+128 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-istanbul cache-miss
+129 http fetch GET 200 https://registry.npmjs.org/@vitest%2fcoverage-istanbul 200ms (cache miss)
+130 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-istanbul set size:undefined disposed:false
+131 silly fetch manifest @vitest/coverage-v8@4.1.11
+132 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 cache-miss
+133 http fetch GET 200 https://registry.npmjs.org/@vitest%2fcoverage-v8 171ms (cache miss)
+134 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 set size:undefined disposed:false
+135 silly fetch manifest @vitest/browser@4.1.11
+136 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser cache-miss
+137 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser 483ms (cache miss)
+138 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser set size:undefined disposed:false
+139 silly fetch manifest @vitest/ui@4.1.11
+140 silly packumentCache full:https://registry.npmjs.org/@vitest%2fui cache-miss
+141 http fetch GET 200 https://registry.npmjs.org/@vitest%2fui 248ms (cache miss)
+142 silly packumentCache full:https://registry.npmjs.org/@vitest%2fui set size:undefined disposed:false
+143 silly fetch manifest happy-dom@*
+144 silly packumentCache full:https://registry.npmjs.org/happy-dom cache-miss
+145 http fetch GET 200 https://registry.npmjs.org/happy-dom 318ms (cache miss)
+146 silly packumentCache full:https://registry.npmjs.org/happy-dom set size:undefined disposed:false
+147 silly fetch manifest jsdom@*
+148 silly packumentCache full:https://registry.npmjs.org/jsdom cache-miss
+149 http fetch GET 200 https://registry.npmjs.org/jsdom 278ms (cache miss)
+150 silly packumentCache full:https://registry.npmjs.org/jsdom set size:undefined disposed:false
+151 silly fetch manifest canvas@^3.0.0
+152 silly packumentCache full:https://registry.npmjs.org/canvas cache-miss
+153 http fetch GET 200 https://registry.npmjs.org/canvas 247ms (cache miss)
+154 silly packumentCache full:https://registry.npmjs.org/canvas set size:undefined disposed:false
+155 verbose stack TypeError: Cannot read properties of null (reading 'edgesOut')
+155 verbose stack     at #loadPeerSet (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1286:38)
+155 verbose stack     at async #loadPeerSet (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1294:11)
+155 verbose stack     at async #loadPeerSet (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1294:11)
+155 verbose stack     at async #loadPeerSet (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1294:11)
+155 verbose stack     at async #loadPeerSet (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1305:23)
+155 verbose stack     at async #loadPeerSet (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1294:11)
+155 verbose stack     at async #buildDepStep (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:901:11)
+155 verbose stack     at async Arborist.buildIdealTree (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:181:7)
+155 verbose stack     at async Promise.all (index 1)
+155 verbose stack     at async Arborist.reify (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:131:5)
+156 error Cannot read properties of null (reading 'edgesOut')
+157 silly unfinished npm timer reify 1792131557119
+158 silly unfinished npm timer reify:loadTrees 1792131557243
+159 silly unfinished npm timer idealTree:buildDeps 1792131557273
+160 silly unfinished npm timer idealTree:#root 1792131557274
+161 verbose cwd C:\Users\Arshu\Documents\Codex\2026-10-16\i-want-you-to-create-a\outputs\clothing-admin-dashboard
+162 verbose os Windows_NT 10.0.19045
+163 verbose node v20.19.4
+164 verbose npm  v10.8.2
+165 notice
+165 notice New major version of npm available! 10.8.2 -> 12.2.0
+165 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.0
+165 notice To update run: npm install -g npm@12.2.0
+165 notice  { force: true, [Symbol(proc-log.meta)]: true }
+166 verbose exit 1
+167 verbose code 1
+168 error A complete log of this run can be found in: C:\Users\Arshu\Documents\Codex\2026-10-16\i-want-you-to-create-a\outputs\clothing-admin-dashboard\.npm-cache-verify\_logs\2026-10-16T06_19_15_925Z-debug-0.log
