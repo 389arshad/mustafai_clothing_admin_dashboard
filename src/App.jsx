@@ -3,8 +3,7 @@ import { api, ApiError } from "./api";
 
 const categories = [{ path: "sarees", label: "Sarees" }, { path: "suits", label: "Suits" }, { path: "suit-pieces", label: "Suit piece" }, { path: "panties", label: "Panties" }, { path: "bras", label: "Bras" }, { path: "dupattas", label: "Dupattas" }];
 const matchingCategories = new Set(["sarees", "suits", "panties", "bras", "dupattas"]);
-const suitSizes = ["S", "M", "L", "XL", "XXL", "3XL", "4XL"];
-const blankProduct = { smallOverlayText: "", title: "", description: "", smallDescription: "", color: "", colorHexacode: "#000000", fabricType: "", size: "", price: "", discount: "0", purpose: "", isFeatured: false, productNumber: "0" };
+const blankProduct = { smallOverlayText: "", title: "", description: "", smallDescription: "", color: "", colorHexacode: "#000000", fabricType: "", size: "", price: "", discount: "0", purpose: "", isFeatured: false };
 
 function Login({ onAuthenticated }) {
   const [username, setUsername] = useState("admin");
@@ -29,9 +28,9 @@ function ProductForm({ product, category, onSave, onCancel, saving }) {
   const [image, setImage] = useState(null);
   const change = event => setValues({ ...values, [event.target.name]: event.target.value });
   function submit(event) { event.preventDefault(); onSave(values, image); }
-  const fields = [["smallOverlayText", "Overlay text"], ["title", "Title"], ["smallDescription", "Short description"], ["color", "Color"], ["colorHexacode", "Color hex code"], ["fabricType", "Fabric type"], ["size", "Size"], ["price", "Price"], ["discount", "Discount (%)"], ["purpose", "Purpose"], ["productNumber", "Product number"]];
+  const fields = [["smallOverlayText", "Overlay text"], ["title", "Title"], ["smallDescription", "Short description"], ["color", "Color"], ["colorHexacode", "Color hex code"], ["fabricType", "Fabric type"], ["size", "Size"], ["price", "Price"], ["discount", "Discount (%)"], ["purpose", "Purpose"]];
   return <div className="modal-backdrop"><section className="modal"><header><h2>{product?.id ? "Edit product" : "Add product"}</h2><button className="icon-button" onClick={onCancel}>×</button></header><form onSubmit={submit} className="product-form">
-    {fields.map(([name, label]) => <label key={name}>{label}{name === "size" && category === "suits" ? <select name="size" value={values.size ?? ""} onChange={change} required><option value="">Select suit size</option>{suitSizes.map(size => <option key={size} value={size}>{size}</option>)}</select> : <input name={name} type={name === "price" || name === "discount" || name === "productNumber" ? "number" : "text"} min={name === "price" || name === "discount" || name === "productNumber" ? "0" : undefined} step={name === "price" || name === "discount" ? "0.01" : undefined} value={values[name] ?? ""} onChange={change} required />}</label>)}
+    {fields.map(([name, label]) => <label key={name}>{label}<input name={name} type={name === "price" || name === "discount" ? "number" : "text"} min={name === "price" || name === "discount" ? "0" : undefined} step={name === "price" || name === "discount" ? "0.01" : undefined} placeholder={name === "size" ? "Example: S, M, L" : undefined} value={values[name] ?? ""} onChange={change} required /></label>)}
     <label>Featured product<input name="isFeatured" type="checkbox" checked={Boolean(values.isFeatured)} onChange={event => setValues({ ...values, isFeatured: event.target.checked })} /></label>
     <label className="wide">Description<textarea name="description" value={values.description ?? ""} onChange={change} required /></label>
     <label className="wide">Product image {product?.id && "(leave empty to keep current image)"}<input type="file" accept="image/jpeg,image/png,image/webp" required={!product?.id} onChange={event => setImage(event.target.files[0])} /></label>
