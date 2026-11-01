@@ -39,8 +39,8 @@ function ProductForm({ product, category, onSave, onCancel, saving }) {
 }
 
 const suitPartTypes = [
+  { value: "kurti", label: "Kurti" },
   { value: "salwar", label: "Salwar" },
-  { value: "payzama", label: "Payzama" },
   { value: "dupatta", label: "Dupatta" }
 ];
 
